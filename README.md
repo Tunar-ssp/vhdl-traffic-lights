@@ -8,7 +8,9 @@ A traffic light controller for two crossing roads. We started from the last
 project of the [VHDLwhiz basic tutorials](https://vhdlwhiz.com/basic-vhdl-tutorials/)
 and added a pedestrian button and a night mode.
 
-Video: (link will be added)
+Video: https://www.youtube.com/watch?v=blZQYmrpp5U
+
+Report: [docs/report.pdf](docs/report.pdf)
 
 ## How it works
 
