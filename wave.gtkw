@@ -1,0 +1,38 @@
+[timestart] 0
+@24
++{Case} top.traffic_tb.caseno
+@28
++{nRst} top.traffic_tb.nrst
+[color] 2
++{ButtonPin} top.traffic_tb.buttonpin
+[color] 2
++{NightPin} top.traffic_tb.nightpin
+@200
+-
+@28
+[color] 1
++{North red} top.traffic_tb.northlamps[2]
+[color] 3
++{North yellow} top.traffic_tb.northlamps[1]
+[color] 4
++{North green} top.traffic_tb.northlamps[0]
+@200
+-
+@28
+[color] 1
++{West red} top.traffic_tb.westlamps[2]
+[color] 3
++{West yellow} top.traffic_tb.westlamps[1]
+[color] 4
++{West green} top.traffic_tb.westlamps[0]
+@200
+-
+@28
+[color] 2
++{WalkLamp} top.traffic_tb.walklamp
+[color] 2
++{WaitLamp} top.traffic_tb.waitlamp
+@420
++{State} top.traffic_tb.i_dut.i_fsm.state
+@24
++{Counter} top.traffic_tb.i_dut.i_fsm.counter
