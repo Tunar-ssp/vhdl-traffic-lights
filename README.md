@@ -10,7 +10,7 @@ and added a pedestrian button and a night mode.
 
 Video: https://www.youtube.com/watch?v=blZQYmrpp5U
 
-Report: [docs/report.pdf](docs/report.pdf)
+Report: [read it here](docs/report.md) or [download the PDF](docs/report.pdf)
 
 ## How it works
 
